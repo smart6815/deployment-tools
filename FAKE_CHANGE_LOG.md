@@ -36,3 +36,4 @@
 2017-12-16 11:18:37 +0000 - improve function
 2017-12-16 11:53:33 +0000 - update docs
 2017-12-16 10:10:04 +0000 - update code
+2017-12-17 11:04:42 +0000 - improve function
