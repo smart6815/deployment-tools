@@ -38,3 +38,4 @@
 2017-12-16 10:10:04 +0000 - update code
 2017-12-17 11:04:42 +0000 - improve function
 2017-12-22 18:26:16 +0000 - update docs
+2017-12-22 16:28:22 +0000 - refactor module
