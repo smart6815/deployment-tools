@@ -51,3 +51,4 @@
 2017-12-30 19:18:03 +0000 - update docs
 2017-12-31 20:32:06 +0000 - improve function
 2017-12-31 18:02:27 +0000 - update docs
+2017-12-31 08:21:49 +0000 - improve function
